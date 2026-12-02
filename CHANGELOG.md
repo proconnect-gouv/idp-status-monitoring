@@ -1,5 +1,11 @@
 # Changelog
 
+## [2026.12.0](https://github.com/proconnect-gouv/idp-status-monitoring/compare/2026.11.2...2026.12.0) (2026-12-02)
+
+### Dépendances
+
+- ⬆️ Bump amqplib from 2.3.3 to 2.4.1 ([#213](https://github.com/proconnect-gouv/idp-status-monitoring/issues/213)) ([7ec6354](https://github.com/proconnect-gouv/idp-status-monitoring/commit/7ec6354103f753bb6cc56e14694d01da8e0e14fe))
+
 ## [2026.11.2](https://github.com/proconnect-gouv/idp-status-monitoring/compare/2026.11.1...2026.11.2) (2026-11-23)
 
 ### Dépendances
