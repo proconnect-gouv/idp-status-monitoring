@@ -16,7 +16,7 @@
       "name": "idp-status-monitoring-consumer",
       "dependencies": {
         "amqp-connection-manager": "5.0.1",
-        "amqplib": "2.4.1",
+        "amqplib": "2.4.3",
         "uuid": "14.0.3",
         "zod": "4.6.7",
       },
@@ -29,7 +29,7 @@
       "dependencies": {
         "@hono/zod-validator": "0.9.1",
         "amqp-connection-manager": "5.0.1",
-        "amqplib": "2.4.1",
+        "amqplib": "2.4.3",
         "hono": "4.13.23",
         "uuid": "14.0.3",
         "zod": "4.6.7",
@@ -98,7 +98,7 @@
 
     "amqp-connection-manager": ["amqp-connection-manager@5.0.1", "", { "dependencies": { "@types/chai-as-promised": "^8.0.2", "promise-breaker": "^7.0.0", "typed-emitter": "^2.1.0" }, "peerDependencies": { "amqplib": "*" } }, "sha512-VclpgvjFSiK6D2LDcZfvqLHZ8dC0xbtmuyMRlzKe9PqWRn6uvTelxzKbWBlQzOeM+2MUK6m6f93o4ia/5NGuig=="],
 
-    "amqplib": ["amqplib@2.4.1", "", {}, "sha512-5J2/ULpAfGNFAaMoh+ezXezvu2Ht72Sr7k223P/NP1QZGs1c29ivlzWGDSqcQU0ZmBeiyDzxGavB0N/3dC8TIA=="],
+    "amqplib": ["amqplib@2.4.3", "", {}, "sha512-WWdpwphKYa2UxVYXqN1QjBdgs5j7pcGPmmLqz+wcvyRdp7bsM+SWP17wMFvYepziVseGLutYsvlV7tnjg/9W0Q=="],
 
     "assertion-error": ["assertion-error@2.0.1", "", {}, "sha512-Izi8RQcffqCeNVgFigKli1ssklIbpHnCYc6AknXGYoB6grJqyeby7jv12JUQgmTAnIDnbck1uxksT4dzN3PWBA=="],
 
