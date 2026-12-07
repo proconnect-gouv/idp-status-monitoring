@@ -1,5 +1,14 @@
 # Changelog
 
+## [2026.12.0](https://github.com/proconnect-gouv/idp-status-monitoring/compare/2026.11.2...2026.12.0) (2026-12-07)
+
+### Dépendances
+
+- ⬆️ Lock file maintenance ([#214](https://github.com/proconnect-gouv/idp-status-monitoring/issues/214)) ([acbc450](https://github.com/proconnect-gouv/idp-status-monitoring/commit/acbc450d38d06b30ece9404392eb56dfd0f37ee8))
+- ⬆️ Bump amqplib from 2.4.1 to 2.4.3 ([#216](https://github.com/proconnect-gouv/idp-status-monitoring/issues/216)) ([e5063f9](https://github.com/proconnect-gouv/idp-status-monitoring/commit/e5063f9edfc18cb23f7cf400e10e5f9a1dd01229))
+- ⬆️ Bump hono from 4.13.21 to 4.13.23 ([#217](https://github.com/proconnect-gouv/idp-status-monitoring/issues/217)) ([8cf1f9a](https://github.com/proconnect-gouv/idp-status-monitoring/commit/8cf1f9ab92720bc5230d3bddf57c199b3bc7dcff))
+- ⬆️ Bump amqplib from 2.3.3 to 2.4.1 ([#213](https://github.com/proconnect-gouv/idp-status-monitoring/issues/213)) ([7ec6354](https://github.com/proconnect-gouv/idp-status-monitoring/commit/7ec6354103f753bb6cc56e14694d01da8e0e14fe))
+
 ## [2026.11.2](https://github.com/proconnect-gouv/idp-status-monitoring/compare/2026.11.1...2026.11.2) (2026-11-23)
 
 ### Dépendances
